@@ -1,5 +1,3 @@
-# Lunar for Lemmy Privacy Policy
-
 Privacy Policy Explaining the Handling of Your Personal Information within Lunar for Lemmy
 
 ## Information Tracking
