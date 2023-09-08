@@ -1,4 +1,4 @@
-Privacy Policy Explaining the Handling of Your Personal Information within Lunar for Lemmy
+Privacy policy explaining the handling of your personal information within Lunar for Lemmy
 
 ## Information Tracking
 
